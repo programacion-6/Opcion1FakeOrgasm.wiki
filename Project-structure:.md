@@ -1,3 +1,4 @@
+# AUTHOR: DIEGO FIGUEROA
 The project applies the MVC architectural pattern, below we will briefly explain the file structure and its function.
 
 ## Controller
@@ -64,12 +65,14 @@ Defines the repositories for interaction with the database.
 - Concrete: Concrete implementations of the repositories.
 - BookRepository, FineRepository, etc.: Implementations that interact with the database.
 
-- Services Services that encapsulate domain-specific logic.
+### Services
+Services that encapsulate domain-specific logic.
 - FineCalculator: Calculates fines.
 - Lender: Manages the book loan process.
 - Other specialized services.
 
-- Validators Handles the validation of entities and their business rules.
+### Validators
+Handles the validation of entities and their business rules.
 - Exceptions: Defines exceptions that can be thrown during validation.
 - Logger: Logs system events.
 
@@ -77,25 +80,25 @@ Defines the repositories for interaction with the database.
 
 This directory contains the classes responsible for the presentation layer. Components that format, receive, render, and change views are defined here, facilitating user interaction and the representation of data in the appropriate format.
 
-## FormatterFactories
+### FormatterFactories
 This subdirectory contains the formatter factories. These factories are responsible for creating formatter instances as needed.
 
 - Concrete: Concrete classes that implement the formatter interface
 - IEntityFormatterFactory.cs: Defines an interface for entity formatter factories, which standardize how formatter instances are created.
 
-## Receivers
+### Receivers
 This subdirectory contains the receiver classes, which handle receiving data in the view.
 
 - ConsoleReceiver: Class that implements receiving data through the console.
 - IReceiver: Interface that defines the general behavior of a receiver in the system.
 
-## Renderers
+### Renderers
 The Renderers directory contains the classes responsible for the representation of information.
 
 - Concrete: Concrete implementations of renderers,although no specific files are shown in the image.
 - Interfaces: Defines the interfaces needed to create renderers.
 
-## RenderingFormatters
+### RenderingFormatters
 
 This subdirectory contains formatters that are responsible for rendering various entities, such as books, debts, loans, and users.
 
@@ -106,12 +109,12 @@ This subdirectory contains formatters that are responsible for rendering various
 - IEntityFormatter.cs: Interface that defines the general behavior of entity formatters.
 - IEntityVerboseFormatter.cs: Interface for detailed formatters that show more extensive information about entities.
 
-## Utils
+### Utils
 This subdirectory contains utilities for formatting and presenting data.
 
 - ConsoleFormatter: Class that facilitates formatting of specific data for the console.
 
-## ViewChangers
+### ViewChangers
 This subdirectory manages switching between different views.
 
 - AbstractViewChanger: Abstract class that defines the base behavior for switching between views.
