@@ -9,7 +9,7 @@ Before you start, make sure you have the following installed:
 # Clone Repository
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/programacion-6/Opcion1FakeOrgasm.git
 ```
 
 # Configure the Development Environment
