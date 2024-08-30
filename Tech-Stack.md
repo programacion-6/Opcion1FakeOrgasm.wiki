@@ -1,3 +1,5 @@
+AUTHOR: Samuel Escalera Herrera
+
 ## Programming Language and Platform
 
 C# (.NET 8.0): The main project is developed in C# using .NET 8.0.
