@@ -1,4 +1,4 @@
-AUTHOR: Diego Figueria
+AUTHOR: Diego Hernán Figueroa
 The project applies the MVC architectural pattern, below we will briefly explain the file structure and its function.
 
 ## Controller
